@@ -1,0 +1,2 @@
+# QuranSetor
+Seoran hafalan 
